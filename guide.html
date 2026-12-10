@@ -62,10 +62,24 @@
   ul { margin: 0 0 14px; padding-left: 22px; }
   li { margin-bottom: 6px; }
   a { color: var(--accent); }
+  .edge-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
   .home-link {
     display: inline-block;
-    margin-bottom: 20px;
     font-size: 0.9rem;
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: 1px solid var(--rule);
+    text-decoration: none;
+    color: var(--text);
+  }
+  .home-link:hover {
+    border-color: var(--accent);
   }
   .toc {
     background: rgba(24, 95, 165, 0.06);
@@ -135,8 +149,10 @@
 </head>
 <body>
 <main>
-  <a class="home-link" href="/">← Enough for Today</a>
-  <a class="home-link" href="/support.html" style="float: right;">Support the developer ❤️</a>
+  <div class="edge-links">
+    <a class="home-link" href="/">← Enough for Today</a>
+    <a class="home-link" href="/support.html">Support the developer ❤️</a>
+  </div>
   <h1>User's Guide</h1>
   <p class="subtitle">Enough for Today — a pacing app for the chronically ill and the chronically overworking</p>
 
@@ -948,9 +964,10 @@
     <p>Full detail: <a href="/privacy.html">Privacy Policy</a>.</p>
   </div>
 
-  <p style="text-align: center; margin-top: 32px;">
-    <a href="/support.html">Support the developer ❤️</a>
-  </p>
+  <div class="edge-links" style="margin-top: 32px; margin-bottom: 0;">
+    <a class="home-link" href="/">← Enough for Today</a>
+    <a class="home-link" href="/support.html">Support the developer ❤️</a>
+  </div>
 
   <footer>Enough for Today</footer>
 </main>
