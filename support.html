@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support Enough for Today</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fafaf8;
+    --text: #1c1c1c;
+    --muted: #5a5a5a;
+    --accent: #185FA5;
+    --rule: #e2e2df;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16181a;
+      --text: #eceeef;
+      --muted: #a3a8ac;
+      --accent: #7fb3e8;
+      --rule: #2c2f32;
+    }
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 60px 20px 80px;
+    text-align: center;
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin: 0 0 16px;
+  }
+  p.intro {
+    text-align: left;
+    font-size: 0.98rem;
+  }
+  .tier-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin: 32px 0 8px;
+  }
+  @media (max-width: 480px) {
+    .tier-grid { grid-template-columns: 1fr; }
+  }
+  .tier-card {
+    display: block;
+    padding: 22px 16px;
+    border-radius: 14px;
+    border: 1px solid var(--rule);
+    text-decoration: none;
+    color: var(--text);
+    text-align: center;
+  }
+  .tier-card:hover {
+    border-color: var(--accent);
+  }
+  .tier-card img {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+  .tier-name {
+    font-weight: 600;
+    font-size: 1.05rem;
+  }
+  .tier-blurb {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin: 2px 0 10px;
+  }
+  .tier-price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  nav {
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+  nav a {
+    display: block;
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: 1px solid var(--rule);
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.95rem;
+  }
+  nav a:hover {
+    border-color: var(--accent);
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Support Enough for Today</h1>
+  <p class="intro">
+    Enough for Today is free, and always will be. If it's helped you prevent a crash or avoid
+    burnout, this is a way to say thanks and to help us afford the time for more development on
+    this, and other healthy-life &amp; personal effectiveness apps.
+  </p>
+
+  <div class="tier-grid">
+    <a class="tier-card" href="https://buy.stripe.com/9B64gB9TPbMd2Y7gYL9EI00">
+      <img src="sponsor-badges/spark.png" alt="Spark badge">
+      <div class="tier-name">Spark</div>
+      <div class="tier-blurb">A small thank-you.</div>
+      <div class="tier-price">$5</div>
+    </a>
+    <a class="tier-card" href="https://buy.stripe.com/6oUdRb8PLaI97enbEr9EI01">
+      <img src="sponsor-badges/candle.png" alt="Candle badge">
+      <div class="tier-name">Candle</div>
+      <div class="tier-blurb">A real thank-you.</div>
+      <div class="tier-price">$15</div>
+    </a>
+    <a class="tier-card" href="https://buy.stripe.com/7sY4gBc1X6rT2Y723R9EI02">
+      <img src="sponsor-badges/lantern.png" alt="Lantern badge">
+      <div class="tier-name">Lantern</div>
+      <div class="tier-blurb">A generous thank-you.</div>
+      <div class="tier-price">$35</div>
+    </a>
+    <a class="tier-card" href="https://buy.stripe.com/00w8wRd612bD1U37ob9EI04">
+      <img src="sponsor-badges/beacon.png" alt="Beacon badge">
+      <div class="tier-name">Beacon</div>
+      <div class="tier-blurb">You're amazing, thank-you.</div>
+      <div class="tier-price">$75</div>
+    </a>
+  </div>
+
+  <nav>
+    <a href="/index.html">Back to Enough for Today</a>
+    <a href="/guide.html">User's Guide</a>
+  </nav>
+  <footer>Enough for Today</footer>
+</main>
+</body>
+</html>
