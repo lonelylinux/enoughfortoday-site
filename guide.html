@@ -136,6 +136,7 @@
 <body>
 <main>
   <a class="home-link" href="/">← Enough for Today</a>
+  <a class="home-link" href="/support.html" style="float: right;">Support the developer ❤️</a>
   <h1>User's Guide</h1>
   <p class="subtitle">Enough for Today — a pacing app for the chronically ill and the chronically overworking</p>
 
@@ -321,8 +322,8 @@
     <p>Some graph bars have a tiny dot above them. The dot marks a day you declared a
     <a href="#howto-checkin-status">Rest day</a>. Generally, Rest days shouldn't run over budget.</p>
 
-    <p>Budget adherence shows a bar for each day's spend, coded for whether that day was within
-    budget, over budget, or has no data.</p>
+    <p>Budget adherence shows a bar for each day's spend, coded for whether that day stayed within
+    both your budget and your heavy-task limit, went over either one, or has no data.</p>
 
     <p>Cost by domain breaks each day's costs down into Physical, Emotional, and Cognitive, so you
     can see where your energy is actually going — see <a href="#tips-domains">Domain Scoring</a>.</p>
@@ -349,8 +350,8 @@
     <figcaption>Shown once after a real calculation change — dismiss it and it stays dismissed</figcaption>
   </figure>
   <figure>
-    <img src="3_reports_1.png" alt="Reports — Budget adherence chart, bars colored for within-budget, over-budget, and no-data days">
-    <figcaption>Budget adherence — a bar per day, colored by whether you stayed in budget</figcaption>
+    <img src="3_reports_1.png" alt="Reports — Budget adherence chart, bars colored for within-limit, over-limit, and no-data days">
+    <figcaption>Budget adherence — a bar per day, colored by whether you stayed within budget and heavy-task limit</figcaption>
   </figure>
   <figure>
     <img src="3_new_report_by_domain_week.png" alt="Reports — Cost by domain and Net trend charts, week view">
@@ -574,9 +575,9 @@
     wisdom of trends.</p>
 
     <p>Budget adherence shows how well your activities are matching your resources: bar height
-    reflects your daily spend, coded for whether that day was within budget, over budget, or has
-    no data (exact colors depend on your theme — see
-    <a href="#howto-setup-themes">Appearance Themes</a>). A line crosses each bar at that day's
+    reflects your daily spend, coded for whether that day stayed within both your budget and your
+    heavy-task limit, went over either one, or has no data (exact colors depend on your theme —
+    see <a href="#howto-setup-themes">Appearance Themes</a>). A line crosses each bar at that day's
     budget, so you can see how far above or below it your actual spend landed.</p>
 
     <p>Cost by domain shows the balance of loads in your days by domain: Physical, Emotional, and
@@ -590,8 +591,9 @@
     Levels</a> for how to read this alongside Recovery inputs.</p>
 
     <p>Day Mode calendar offers a month-at-a-glance view for Normal, Back-off, and Rest days, and
-    days with no data — colored and bordered by whether each day stayed in budget, to help you spot
-    the patterns that drive crashes, burnout, and recovery alike.</p>
+    days with no data — bordered in red for any day that went over budget, over its heavy-task
+    limit, or both, to help you spot the patterns that drive crashes, burnout, and recovery
+    alike.</p>
 
     <p>Menu insights shows your top most-frequently-logged activities, with their average cost,
     payoff, and net — useful for deciding how to schedule items to balance your load, or for
@@ -605,8 +607,8 @@
     after you've dismissed the banner.</p>
   </div>
   <figure>
-    <img src="3_reports_1.png" alt="Reports — Budget adherence chart, bars colored for within-budget, over-budget, and no-data days">
-    <figcaption>Budget adherence — a bar per day, colored by whether you stayed in budget</figcaption>
+    <img src="3_reports_1.png" alt="Reports — Budget adherence chart, bars colored for within-limit, over-limit, and no-data days">
+    <figcaption>Budget adherence — a bar per day, colored by whether you stayed within budget and heavy-task limit</figcaption>
   </figure>
   <figure>
     <img src="3_reports_algo_alert.png" alt="Reports — notice that the budget formula changed, with a Got it button">
@@ -945,6 +947,10 @@
 
     <p>Full detail: <a href="/privacy.html">Privacy Policy</a>.</p>
   </div>
+
+  <p style="text-align: center; margin-top: 32px;">
+    <a href="/support.html">Support the developer ❤️</a>
+  </p>
 
   <footer>Enough for Today</footer>
 </main>
