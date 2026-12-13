@@ -190,7 +190,7 @@
       <li><a href="#howto-reports">Reports</a> — Reading Your Reports</li>
       <li><a href="#howto-setup">Setting Up Your App</a>
         <ul>
-          <li><a href="#howto-setup-scale">Scale, Thresholds &amp; Premiums</a></li>
+          <li><a href="#howto-setup-scale">Scale &amp; Thresholds</a></li>
           <li><a href="#howto-setup-default">Default Day</a></li>
           <li><a href="#howto-setup-modifiers">Day Modifiers</a></li>
           <li><a href="#howto-setup-rest">Rest Reminder</a></li>
@@ -294,11 +294,11 @@
   </div>
   <div class="strip-sequence">
     <figure>
-      <img src="1_today_budget_banner_in.png" alt="Budget box reading Within budget, with spendable budget and used/payoff/remaining">
+      <img src="01_today_in_budget.png" alt="Budget box reading Budget, Used, and Remaining, with Payoff below it and a Heavy tasks line">
       <figcaption>Within budget</figcaption>
     </figure>
     <figure>
-      <img src="1_today_budget_banner_over.png" alt="Budget box reading Over budget, with spendable budget and used/payoff/over-by">
+      <img src="01_today_over_budget_over_heavy.png" alt="Budget box reading Over by, with spendable budget, used, payoff, and a Heavy tasks line">
       <figcaption>Over budget</figcaption>
     </figure>
   </div>
@@ -398,8 +398,8 @@
     <a href="#howto-setup-rest">Rest reminder</a> controls the days-since-rest indicator on
     Today.</p>
 
-    <p>Tap "Show advanced" for <a href="#howto-setup-scale">heavy-task ceilings and premiums</a> —
-    settings most people won't need to touch. Further down: links out to
+    <p>Tap "Show advanced" for <a href="#howto-setup-scale">heavy-task ceilings and the recharge
+    marker</a> — settings most people won't need to touch. Further down: links out to
     <a href="#howto-setup-default">Default Day</a> and to
     <a href="#howto-setup-backup">Backup, restore &amp; wipe</a>,
     <a href="#howto-setup-themes">Appearance themes</a>, and a short note that this app isn't
@@ -468,8 +468,8 @@
     before making changes.</p>
   </div>
   <figure>
-    <img src="1_today_backoff_1.png" alt="Back-off day banner with reason text">
-    <figcaption>Back-off day — the banner always names the reason</figcaption>
+    <img src="01_today_over_heavy.png" alt="Back-off day banner with reason text, and a budget box showing a Heavy tasks line naming which domains are over">
+    <figcaption>Back-off day — the banner always names the reason; the Heavy tasks line names which domain, when over</figcaption>
   </figure>
 
   <h2 id="howto-plan">Plan Your Day</h2>
@@ -509,17 +509,13 @@
   <h3 id="howto-plan-past">A Past Day</h3>
   <div class="drafted">
     <p>Tap the left arrow, or the date in the middle to get a calendar control, to look at an
-    earlier day. You can fill in missed information or update a note on a task. To protect against
-    mistaken changes, a past day must be saved on purpose — the edit screen will prompt you to do
-    that if you start to navigate away without saving. When you're adding tasks to a day other than
-    today, the "Adding to: …" banner changes color to make that obvious.</p>
+    earlier day. You can fill in missed information or update a note on a task. Changes to a past
+    day save automatically as you make them — there's nothing to tap and nothing to lose by
+    navigating away. When you're adding tasks to a day other than today, the "Adding to: …" banner
+    changes color to make that obvious.</p>
   </div>
   <figure>
-    <img src="1_Today_save_checkin.png" alt="Save check-in button on a past day">
-    <figcaption>Past-day edits stay a preview until you tap "Save check-in"</figcaption>
-  </figure>
-  <figure>
-    <img src="01_today_over-budget_back-off_2.png" alt="Log a missed check-in form for a past day, with Body Battery and sleep score fields">
+    <img src="01_prior_back-off_over_budget.png" alt="A past day's Back-off banner and budget box, with the Log a missed check-in form below it">
     <figcaption>Didn't check in that day? "Log a missed check-in" fills in the gap after the fact</figcaption>
   </figure>
 
@@ -640,7 +636,7 @@
   </figure>
 
   <h2 id="howto-setup">Setting Up Your App</h2>
-  <h3 id="howto-setup-scale">Scale, Thresholds &amp; Premiums</h3>
+  <h3 id="howto-setup-scale">Scale &amp; Thresholds</h3>
   <div class="drafted">
     <p>Scale max controls the top of the cost/payoff scale for all three domains (Physical,
     Emotional, Cognitive) — it's what every task's numbers are measured against, and what Reports
@@ -648,8 +644,8 @@
     metrics other than the Garmin default inputs, may want to adjust it.</p>
 
     <p>Heavy threshold defines what counts as a heavy task: any task with a domain cost at or above
-    this number is charged a premium against your budget, because a single hard workout — or a
-    single upsetting argument — can have an outsized effect toward triggering a crash.</p>
+    this number counts against your heavy-task allowance (below), because a single hard workout —
+    or a single upsetting argument — can have an outsized effect toward triggering a crash.</p>
 
     <p>Battery + sleep → budget shows the numbers behind your daily budget: your Default and
     Back-off pacing percentages. Changing either one adjusts the core of the pacing system, so both
@@ -679,12 +675,6 @@
     flag you see on tasks in your menu (see <a href="#tips-good-stuff">Good Stuff First</a>): an
     item earns the flag once its total cost is at or below the max, and its payoff-to-cost ratio
     meets or beats the minimum.</p>
-
-    <p>Heavy task premiums set, per domain, one or more cost thresholds and how much extra each one
-    adds to that task's charged cost — not a multiplier, an addition. With the defaults shown
-    below, a task with a Physical cost of 4 adds a 1-point premium (charged as 5 against your
-    budget), and a cost of 5 adds 1.5 (charged as 6.5). Add more thresholds per domain with "+ Add
-    threshold" if you want finer control over how steeply heavier tasks get charged.</p>
   </div>
   <figure>
     <img src="4_setup_1.png" alt="Scale max and Heavy threshold fields, with Default and Back-off pacing below">
@@ -701,10 +691,6 @@
   <figure>
     <img src="04_setup_heavy_count_allowed.png" alt="Heavy count allowed, with separate Normal and Back-off columns per domain and as a total, and Total cost ceiling per domain below it">
     <figcaption>Heavy count allowed — separate Normal and Back-off numbers, side by side — and Total cost ceiling per domain</figcaption>
-  </figure>
-  <figure>
-    <img src="4_setup_advanced_2.png" alt="Green recharge marker settings and the Heavy task premiums threshold table">
-    <figcaption>Green recharge marker, and heavy-task premiums — add a threshold per domain</figcaption>
   </figure>
 
   <h3 id="howto-setup-default">Default Day</h3>
@@ -802,8 +788,7 @@
   <h3 id="howto-setup-themes">Appearance Themes</h3>
   <div class="drafted">
     <p>Enough for Today lets you customize its appearance with different color themes, including a
-    dedicated Color-safe theme built for colorblind readers, and a couple of decorative themes
-    available for sponsors.</p>
+    dedicated Color-safe theme built for colorblind readers.</p>
 
     <p>Status colors mentioned elsewhere in this Guide — budget status, the rest-day counter, and
     so on — reflect whichever theme you've picked, and specifically the default Calm theme. Pick
